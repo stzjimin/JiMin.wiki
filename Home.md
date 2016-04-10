@@ -1,1 +1,3 @@
-Home
+Assignment_01 & Assignment_02 Wiki!!  
+  
+Git사용법이 미숙한 관계로 두 프로젝트는 하나의 리파지터리에 실렸습니다...  
